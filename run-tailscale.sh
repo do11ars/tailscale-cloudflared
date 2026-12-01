@@ -3,7 +3,7 @@
 /render/tailscaled --tun=userspace-networking --socks5-server=localhost:1055 &
 PID=$!
 
-until /render/tailscale up --authkey="${TAILSCALE_AUTHKEY}" --hostname="${RENDER_SERVICE_NAME}"; do
+until /render/tailscale up --authkey="${TAILSCALE_AUTHKEY}" --accept-routes --hostname="${RENDER_SERVICE_NAME}"; do
   sleep 0.1
 done
 
