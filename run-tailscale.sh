@@ -12,7 +12,7 @@ echo "Tailscale is up at IP ${tailscale_ip}"
 
 socat TCP4-LISTEN:80,fork,reuseaddr SOCKS5:127.0.0.1:1055:100.66.66.66:80 &
 SOCAT_PID=$!
-socat TCP4-LISTEN:3443,fork,reuseaddr SOCKS5:127.0.0.1:1055:100.66.66.66:3443 &
+socat TCP4-LISTEN:3443,fork,reuseaddr SOCKS5:127.0.0.1:1055:100.66.66.66:443 &
 SOCAT2_PID=$!
 socat TCP4-LISTEN:5432,fork,reuseaddr SOCKS5:127.0.0.1:1055:100.66.66.66:5432 &
 SOCAT3_PID=$!
